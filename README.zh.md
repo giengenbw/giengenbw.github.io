@@ -1,6 +1,24 @@
-# ZIEGLER LAB V9
+<p align="center">
+  <img src="assets/logo.png" alt="ZIEGLER LAB V9" width="128" />
+</p>
 
-用于采购谈判训练与本地订单核对的内部浏览器演示程序，版本 0.9.0。
+<h1 align="center">ZIEGLER LAB V9</h1>
+
+<p align="center">用于采购谈判训练与本地订单核对的内部浏览器演示程序，版本 0.9.0。</p>
+
+<p align="center">
+  <a href="./README.en.md"><img alt="English" src="https://img.shields.io/badge/English-EN-334155?style=for-the-badge" /></a>
+  <a href="./README.de.md"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-334155?style=for-the-badge" /></a>
+  <a href="./README.zh.md"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-React_19-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="version" src="https://img.shields.io/badge/version-0.9.0-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-internal-B45309?style=flat-square" />
+</p>
+
+<a id="readme-zh"></a>
 
 ## 中文
 

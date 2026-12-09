@@ -1,6 +1,24 @@
-# ZIEGLER LAB V9
+<p align="center">
+  <img src="assets/logo.png" alt="ZIEGLER LAB V9" width="128" />
+</p>
 
-Internal browser demonstrator for procurement training and local order review, version 0.9.0.
+<h1 align="center">ZIEGLER LAB V9</h1>
+
+<p align="center">Internal browser demonstrator for procurement training and local order review, version 0.9.0.</p>
+
+<p align="center">
+  <a href="#readme-en"><img alt="English" src="https://img.shields.io/badge/English-EN-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-de"><img alt="Deutsch" src="https://img.shields.io/badge/Deutsch-DE-0F766E?style=for-the-badge" /></a>
+  <a href="#readme-zh"><img alt="中文" src="https://img.shields.io/badge/%E4%B8%AD%E6%96%87-ZH-0F766E?style=for-the-badge" /></a>
+</p>
+
+<p align="center">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-React_19-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img alt="version" src="https://img.shields.io/badge/version-0.9.0-0F172A?style=flat-square" />
+  <img alt="status" src="https://img.shields.io/badge/status-internal-B45309?style=flat-square" />
+</p>
+
+<a id="readme-en"></a>
 
 ## English
 
@@ -63,6 +81,8 @@ GitHub Pages, from `.github/workflows/pages.yml`: push to `main` (or run the wor
 - This repository has no `LICENSE` file.
 - `README.en.md`, `README.de.md`, and `README.zh.md` repeat the matching language section as standalone documents.
 
+<a id="readme-de"></a>
+
 ## Deutsch
 
 ### Überblick
@@ -123,6 +143,8 @@ GitHub Pages gemäß `.github/workflows/pages.yml`: auf `main` pushen oder den W
 - `docs/INTEGRATION.md` beschreibt eine Gateway-Konfiguration, die in diesem Repository nicht implementiert ist. Nur verwenden, wenn die IT ein getrenntes Gateway bereitstellt. Tokens und `.env` nicht committen.
 - Eine `LICENSE`-Datei ist nicht vorhanden.
 - `README.en.md`, `README.de.md` und `README.zh.md` wiederholen den jeweiligen Sprachabschnitt als eigenständige Dokumente.
+
+<a id="readme-zh"></a>
 
 ## 中文
 

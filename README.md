@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.png" alt="ZIEGLER LAB V9" width="128" />
+  <img src="assets/logo.png" alt="z-lab V9" width="128" />
 </p>
 
-<h1 align="center">ZIEGLER LAB V9</h1>
+<h1 align="center">z-lab V9</h1>
 
 <p align="center">Internal browser demonstrator for procurement training and local order review, version 0.9.0.</p>
 
@@ -24,7 +24,7 @@
 
 ### Overview
 
-ZIEGLER LAB V9 (`package.json` name `ziegler-lab`, version `0.9.0`) is an internal training and review interface for a procurement workflow. The UI is German, English, and Chinese. This repository is the static GitHub Pages package: a React 19 and Vite frontend, a shared action planner, and a local sandbox. It does not contain a tenant, credentials, live SAP data, or a gateway server.
+z-lab V9 (`package.json` name `z-lab`, version `0.9.0`) is an internal training and review interface for a procurement workflow. The UI is German, English, and Chinese. This repository is the static GitHub Pages package: a React 19 and Vite frontend, a shared action planner, and a local sandbox. It does not contain a tenant, credentials, live SAP data, or a gateway server.
 
 ### What it does
 
@@ -67,7 +67,7 @@ npm run preview
 npm run html
 ```
 
-`npm run dev` and `npm run preview` bind the host `127.0.0.1`. `npm run html` builds `dist/` and writes `ZIEGLER_LAB_V9_DE_EN_ZH.html` in the repository root. `vite.config.js` sets `base` to `./`, so built assets use relative paths.
+`npm run dev` and `npm run preview` bind the host `127.0.0.1`. `npm run html` builds `dist/` and writes `z-lab_V9_DE_EN_ZH.html` in the repository root. `vite.config.js` sets `base` to `./`, so built assets use relative paths.
 
 GitHub Pages, from `.github/workflows/pages.yml`: push to `main` (or run the workflow manually), set Pages to GitHub Actions, and confirm that Actions publishes `dist/` only. Do not publish the development `index.html` by itself. A no-build alternative is to publish the contents of `site/` from a repository root. Pages can be public. Do not put real orders, personal data, or secrets in this site.
 
@@ -87,7 +87,7 @@ GitHub Pages, from `.github/workflows/pages.yml`: push to `main` (or run the wor
 
 ### Überblick
 
-ZIEGLER LAB V9 (`package.json`: Name `ziegler-lab`, Version `0.9.0`) ist eine interne Trainings- und Prüfansicht für einen Beschaffungsablauf. Die Oberfläche ist Deutsch, Englisch und Chinesisch. Dieses Repository ist das statische GitHub-Pages-Paket: React 19, Vite, eine gemeinsame Aktionsplanung und eine lokale Sandbox. Mandant, Zugangsdaten, echte SAP-Daten und ein Gateway-Server sind nicht enthalten.
+z-lab V9 (`package.json`: Name `z-lab`, Version `0.9.0`) ist eine interne Trainings- und Prüfansicht für einen Beschaffungsablauf. Die Oberfläche ist Deutsch, Englisch und Chinesisch. Dieses Repository ist das statische GitHub-Pages-Paket: React 19, Vite, eine gemeinsame Aktionsplanung und eine lokale Sandbox. Mandant, Zugangsdaten, echte SAP-Daten und ein Gateway-Server sind nicht enthalten.
 
 ### Funktionsumfang
 
@@ -130,7 +130,7 @@ npm run preview
 npm run html
 ```
 
-`npm run dev` und `npm run preview` binden den Host `127.0.0.1`. `npm run html` baut `dist/` und schreibt `ZIEGLER_LAB_V9_DE_EN_ZH.html` ins Repository-Stammverzeichnis. `vite.config.js` setzt `base` auf `./`; gebaute Assets verwenden relative Pfade.
+`npm run dev` und `npm run preview` binden den Host `127.0.0.1`. `npm run html` baut `dist/` und schreibt `z-lab_V9_DE_EN_ZH.html` ins Repository-Stammverzeichnis. `vite.config.js` setzt `base` auf `./`; gebaute Assets verwenden relative Pfade.
 
 GitHub Pages gemäß `.github/workflows/pages.yml`: auf `main` pushen oder den Workflow manuell starten, als Pages-Quelle GitHub Actions wählen und prüfen, dass nur `dist/` veröffentlicht wird. Die Entwicklungs-`index.html` nicht allein veröffentlichen. Ohne Build den Inhalt von `site/` im Stamm eines Veröffentlichungs-Repositories bereitstellen. Pages kann öffentlich sein. Keine echten Bestellungen, personenbezogenen Daten oder Geheimnisse auf diese Site legen.
 
@@ -150,7 +150,7 @@ GitHub Pages gemäß `.github/workflows/pages.yml`: auf `main` pushen oder den W
 
 ### 概述
 
-ZIEGLER LAB V9（`package.json` 中名称为 `ziegler-lab`，版本 `0.9.0`）是一套内部采购流程训练与复核界面。界面语言为德文、英文和中文。本仓库是 GitHub Pages 静态包：React 19 与 Vite 前端、共享动作计划，以及本地沙箱。仓库不含租户、凭据、真实 SAP 数据，也不含网关服务端。
+z-lab V9（`package.json` 中名称为 `z-lab`，版本 `0.9.0`）是一套内部采购流程训练与复核界面。界面语言为德文、英文和中文。本仓库是 GitHub Pages 静态包：React 19 与 Vite 前端、共享动作计划，以及本地沙箱。仓库不含租户、凭据、真实 SAP 数据，也不含网关服务端。
 
 ### 功能
 
@@ -193,7 +193,7 @@ npm run preview
 npm run html
 ```
 
-`npm run dev` 与 `npm run preview` 绑定主机 `127.0.0.1`。`npm run html` 会构建 `dist/`，并在仓库根目录写出 `ZIEGLER_LAB_V9_DE_EN_ZH.html`。`vite.config.js` 将 `base` 设为 `./`，构建后的资源使用相对路径。
+`npm run dev` 与 `npm run preview` 绑定主机 `127.0.0.1`。`npm run html` 会构建 `dist/`，并在仓库根目录写出 `z-lab_V9_DE_EN_ZH.html`。`vite.config.js` 将 `base` 设为 `./`，构建后的资源使用相对路径。
 
 GitHub Pages 以 `.github/workflows/pages.yml` 为准：推送到 `main`，或手动运行工作流；Pages 来源选择 GitHub Actions，并确认只发布 `dist/`。不要单独发布开发用的 `index.html`。若不构建，可将 `site/` 的内容放到发布仓库根目录。Pages 站点可能公开。不要把真实订单、个人数据或密钥放到该站点。
 
